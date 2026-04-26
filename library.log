@@ -1,0 +1,29 @@
+[2026-04-26 13:45:11] [INFO] [BranchService] Branch added: B01 - Central Library
+[2026-04-26 13:45:11] [INFO] [BranchService] Branch added: B02 - North Branch
+[2026-04-26 13:45:11] [INFO] [BookService] Book added: 978-0-06-112008-4 - To Kill a Mockingbird
+[2026-04-26 13:45:11] [INFO] [ConsoleNotificationObserver] [NOTIFICATION] [BOOK_ADDED] Book added to inventory: To Kill a Mockingbird
+[2026-04-26 13:45:11] [INFO] [BookService] Book added: 978-0-7432-7356-5 - 1984
+[2026-04-26 13:45:11] [INFO] [ConsoleNotificationObserver] [NOTIFICATION] [BOOK_ADDED] Book added to inventory: 1984
+[2026-04-26 13:45:11] [INFO] [BookService] Book added: 978-0-14-028329-7 - Of Mice and Men
+[2026-04-26 13:45:11] [INFO] [ConsoleNotificationObserver] [NOTIFICATION] [BOOK_ADDED] Book added to inventory: Of Mice and Men
+[2026-04-26 13:45:11] [INFO] [BookService] Book added: 978-0-06-093546-9 - To Have and Have Not
+[2026-04-26 13:45:11] [INFO] [ConsoleNotificationObserver] [NOTIFICATION] [BOOK_ADDED] Book added to inventory: To Have and Have Not
+[2026-04-26 13:45:11] [INFO] [BookService] Book added: 978-0-14-303943-3 - Animal Farm
+[2026-04-26 13:45:11] [INFO] [ConsoleNotificationObserver] [NOTIFICATION] [BOOK_ADDED] Book added to inventory: Animal Farm
+[2026-04-26 13:45:11] [INFO] [BookService] Book added: 978-0-385-33348-1 - The Hobbit
+[2026-04-26 13:45:11] [INFO] [ConsoleNotificationObserver] [NOTIFICATION] [BOOK_ADDED] Book added to inventory: The Hobbit
+[2026-04-26 13:45:11] [INFO] [BookService] Book added: 978-0-06-112241-5 - Brave New World
+[2026-04-26 13:45:11] [INFO] [ConsoleNotificationObserver] [NOTIFICATION] [BOOK_ADDED] Book added to inventory: Brave New World
+[2026-04-26 13:45:11] [INFO] [BookService] Book added: 978-0-7432-7357-2 - The Great Gatsby
+[2026-04-26 13:45:11] [INFO] [ConsoleNotificationObserver] [NOTIFICATION] [BOOK_ADDED] Book added to inventory: The Great Gatsby
+[2026-04-26 13:45:11] [INFO] [BranchService] Book 978-0-06-112008-4 added to branch B01
+[2026-04-26 13:45:11] [INFO] [BranchService] Book 978-0-7432-7356-5 added to branch B01
+[2026-04-26 13:45:11] [INFO] [BranchService] Book 978-0-14-028329-7 added to branch B01
+[2026-04-26 13:45:11] [INFO] [BranchService] Book 978-0-06-093546-9 added to branch B01
+[2026-04-26 13:45:11] [INFO] [BranchService] Book 978-0-14-303943-3 added to branch B02
+[2026-04-26 13:45:11] [INFO] [BranchService] Book 978-0-385-33348-1 added to branch B02
+[2026-04-26 13:45:11] [INFO] [BranchService] Book 978-0-06-112241-5 added to branch B01
+[2026-04-26 13:45:11] [INFO] [BranchService] Book 978-0-7432-7357-2 added to branch B01
+[2026-04-26 13:45:11] [INFO] [PatronService] Patron added: P001 - Alice Johnson
+[2026-04-26 13:45:11] [INFO] [PatronService] Patron added: P002 - Bob Smith
+[2026-04-26 13:45:11] [INFO] [PatronService] Patron added: P003 - Carol White
