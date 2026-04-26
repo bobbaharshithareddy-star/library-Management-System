@@ -54,7 +54,7 @@ public class LibraryConsoleApp {
 
     private void run() {
         System.out.println("\n╔══════════════════════════════════════════╗");
-        System.out.println("║    Library Management System  v1.0       ║");
+        System.out.println("║    Library Management System  Demo       ║");
         System.out.println("╚══════════════════════════════════════════╝\n");
 
         while (true) {
